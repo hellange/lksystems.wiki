@@ -1,2 +1,2 @@
-Welcome to the lksystems wiki!
-[[https://github.com/hellange/repository/blob/master/img/octocat.png|alt=octocat]]
+Screenshot:
+[[https://github.com/hellange/lksystems/blob/master/Screen%20Shot%202018-02-27%20at%2011.26.02.png]]
